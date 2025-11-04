@@ -1,0 +1,151 @@
+/* ===========================
+   ESTILO COTTAGECORE NATURAL
+   Paleta de Cores:
+   - Terra Rica: #5B3A2E
+   - Castanho Envelhecido: #8A6A4A
+   - Areia de Campo: #D6C6B3
+   - Pó de Cereais: #F0E4D7
+   - Verde Folha Suave: #C8D6CA
+   - Verde Musgo Claro: #A9C8A3
+   - Verde Oliva Suave: #7A8A72
+   - Creme Natural: #E7D5C1
+=========================== */
+
+* {
+  box-sizing: border-box;
+  font-family: 'Merriweather', serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌤️ Fundo geral */
+body {
+  background: linear-gradient(135deg, #C8D6CA 0%, #F0E4D7 50%, #A9C8A3 100%);
+  background-attachment: fixed;
+  color: #4a3528;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+/* 📦 Caixa principal */
+.container {
+  background-color: rgba(240, 228, 215, 0.96); /* Pó de Cereais */
+  padding: 2rem;
+  border-radius: 1.2rem;
+  border: 3px solid #8A6A4A; /* Castanho Envelhecido */
+  box-shadow: 0 6px 15px rgba(91, 58, 46, 0.3); /* Terra Rica */
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 18px rgba(91, 58, 46, 0.4);
+}
+
+/* 🌿 Cabeçalho */
+h1 {
+  margin-bottom: 1.4rem;
+  color: #5B3A2E;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  letter-spacing: 1px;
+}
+
+/* 🌱 Campo de entrada */
+input#city {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 2px solid #7A8A72; /* Verde Oliva Suave */
+  border-radius: 0.6rem;
+  font-size: 1rem;
+  background-color: #F0E4D7; /* Pó de Cereais */
+  color: #3e2d20;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input#city:focus {
+  border-color: #A9C8A3; /* Verde Musgo Claro */
+  box-shadow: 0 0 8px #A9C8A3;
+  outline: none;
+}
+
+/* 🌼 Botões */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 0.6rem;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  width: 100%;
+  margin-bottom: 0.6rem;
+  transition: background 0.3s ease, transform 0.15s ease;
+}
+
+/* 🍃 Botão "Buscar" */
+#searchBtn {
+  background-color: #7A8A72; /* Verde Oliva Suave */
+  color: #F0E4D7; /* Pó de Cereais */
+}
+
+#searchBtn:hover {
+  background-color: #A9C8A3;
+  color: #3b2a1f;
+  transform: scale(1.03);
+}
+
+/* ☀️ Botão "Mostrar °F" */
+#toggleUnit {
+  background-color: #E7D5C1; /* Creme Natural */
+  color: #5B3A2E;
+}
+
+#toggleUnit:hover {
+  background-color: #D6C6B3; /* Areia de Campo */
+  transform: scale(1.03);
+}
+
+/* 🍂 Texto de resultado */
+#result {
+  margin-top: 1.6rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 0.6rem;
+  padding: 1rem;
+  border: 2px solid #8A6A4A;
+  color: #4a3528;
+}
+
+/* ✨ Detalhe decorativo antes da caixa */
+.container::before {
+  content: "❋⋆｡˚ ☁︎ ˚｡⋆｡˚🌿˚｡⋆❋";
+  display: block;
+  font-size: 0.9rem;
+  color: #7A8A72;
+  margin-bottom: 0.6rem;
+  opacity: 0.8;
+}
+
+/* 📱 Responsividade */
+@media (max-width: 480px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  button {
+    font-size: 0.95rem;
+  }
+}
